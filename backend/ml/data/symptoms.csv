@@ -1,0 +1,13 @@
+symptoms,department,priority
+"fever, cough, sore throat",General Medicine,NORMAL
+"severe chest pain, breathing difficulty",Cardiology,EMERGENCY
+"mild headache for two days",General Medicine,NORMAL
+"skin rash, itching",Dermatology,NORMAL
+"severe bleeding from deep cut",Emergency Medicine,EMERGENCY
+"loss of consciousness, sudden weakness",Neurology,EMERGENCY
+"stomach ache, nausea",Gastroenterology,NORMAL
+"blurring of vision, eye pain",Ophthalmology,URGENT
+"joint pain, swelling",Orthopedics,NORMAL
+"seizure, fits",Neurology,EMERGENCY
+"continuous vomiting for 24 hours",Gastroenterology,URGENT
+"mild fever, runny nose",General Medicine,NORMAL
